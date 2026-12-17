@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- MySQL Driver -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <!-- Database URL -->
+        <property name="hibernate.connection.url">
+    jdbc:mysql://localhost:3306/ride_booking
+        </property>
+
+        <!-- Database Username -->
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <!-- Database Password -->
+        <property name="hibernate.connection.password">
+            Anshu1809@
+        </property>
+
+        <!-- Hibernate Dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQLDialect
+        </property>
+
+        <!-- Show SQL in Console -->
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <!-- Format SQL -->
+        <property name="hibernate.format_sql">
+            true
+        </property>
+
+        <!-- Automatically create/update tables -->
+       <property name="hibernate.hbm2ddl.auto">update</property>
+
+<mapping class="com.hibernate.ride.model.Customer"/>
+<mapping class="com.hibernate.ride.model.Driver"/>
+<mapping class="com.hibernate.ride.model.Ride"/>
+<mapping class="com.hibernate.ride.model.Payment"/>
+<mapping class="com.hibernate.ride.model.Review"/>
+<mapping class="com.hibernate.ride.model.Vehicle"/>
+
+    </session-factory>
+
+</hibernate-configuration>
