@@ -2,6 +2,27 @@
 
 A Java-based full-stack Ride Booking System designed to manage customers, drivers, ride bookings, and ride operations. The application provides authentication, session management, and complete ride lifecycle management using a layered architecture.
 
+Home Page
+<img width="920" height="437" alt="Screenshot 2026-12-18 131519" src="https://github.com/user-attachments/assets/aed9538f-0408-4eac-95a6-6a752abedac0" />
+
+Customer login 
+<img width="791" height="355" alt="Screenshot 2026-12-18 131531" src="https://github.com/user-attachments/assets/63a03487-9e70-4d59-8256-cf06ff284dd7" />
+
+Customer DashBoard
+<img width="731" height="365" alt="Screenshot 2026-12-18 131927" src="https://github.com/user-attachments/assets/cc54117c-264a-49e1-b93e-18a5ad9a0901" />
+
+<img width="886" height="395" alt="Screenshot 2026-12-18 131941" src="https://github.com/user-attachments/assets/9fa815ee-7bf5-4fdb-9349-c098c726cc83" />
+
+MyRides History
+<img width="881" height="414" alt="Screenshot 2026-12-18 131953" src="https://github.com/user-attachments/assets/e69e80f0-6427-4b20-a0fa-895f356f5fe0" />
+
+Driver DashBoard
+<img width="923" height="429" alt="Screenshot 2026-12-18 132021" src="https://github.com/user-attachments/assets/69795617-40f7-4c66-8794-85472ff48c9d" />
+
+MyActive Rides
+<img width="878" height="238" alt="Screenshot 2026-12-18 132050" src="https://github.com/user-attachments/assets/b5be50e1-eafc-44a3-b3bf-8225283d5fe6" />
+
+
 ## Features
 
 - **User Authentication:** Secure user login and session management.
